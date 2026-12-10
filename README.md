@@ -1,1 +1,0 @@
-# Elevate-Lab-Cybersecrity-intership
