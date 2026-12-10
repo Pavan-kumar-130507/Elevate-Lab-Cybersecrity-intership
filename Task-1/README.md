@@ -30,6 +30,7 @@ To discover devices and identify open ports on an authorized local network using
 8. Saved scan results.
 
 5. ----Commands Used----
+
 Check Nmap:
 "nmap --version"
 
