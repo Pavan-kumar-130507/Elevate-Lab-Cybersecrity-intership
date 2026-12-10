@@ -29,7 +29,7 @@ To discover devices and identify open ports on an authorized local network using
 7. Identified possible security risks.
 8. Saved scan results.
 
-5. ----Commands Used----
+ 5.Commands Used
 
 Check Nmap:
 "nmap --version"
