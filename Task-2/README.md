@@ -15,9 +15,10 @@ To identify phishing characteristics in a suspicious email sample.
 
 3. Email Sample:
 Sender: security-alert@example-fake.com
+
 Subject: Urgent! Your account will be blocked.
 
-4. Phishing Indicators Analysis
+5. Phishing Indicators Analysis
 1. Sender Email Address:
 The sender domain appeared unusual and could not be verified.
 
